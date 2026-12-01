@@ -44,93 +44,72 @@
     </header>
 
         <main class="container gallery">
-            <h1 class="mt-4">Photo gallery</h1>
+            <h1 class="mt-4 gallery-title">Photo gallery</h1>
+            <p class="gallery-sub">Pick a thumbnail, use the arrows, or click the big photo to enlarge it.</p>
 
-            <section>
-                <h2><b>Landscapes and Culture</b></h2>
-            <div class="row g-3">
-                <div class="col-12 col-sm-6">
-                    <figure>
-                        <img src="images/pic1.jpg" alt="Lesotho highlands where the mountains meet the sky">
-                    <figcaption>The Lesotho highlands</figcaption>
-                    </figure>
+            <section class="viewer" aria-label="Photo viewer">
+                <div class="stage">
+                    <img id="featuredImg" src="images/pic1.jpg" alt="Lesotho highlands where the mountains meet the sky">
+                    <button type="button" class="nav-arrow prev-photo" id="prevPhoto" aria-label="Previous photo">&#10094;</button>
+                    <button type="button" class="nav-arrow next-photo" id="nextPhoto" aria-label="Next photo">&#10095;</button>
                 </div>
-                <div class="col-12 col-sm-6">
-                    <figure>
-                        <img src="images/pic2.jpg" alt="Poli-hali dam">
-                    <figcaption>The Kingdom in the sky, one trail at a time</figcaption>
-                    </figure>
+                <div class="viewer-bar">
+                    <span id="featuredCaption">The Lesotho highlands</span>
+                    <span id="featuredCount">1 / 11</span>
                 </div>
+                <div class="thumbs" id="thumbs">
+                    <button type="button" class="thumb active" data-full="images/pic1.jpg" data-alt="Lesotho highlands where the mountains meet the sky" data-caption="The Lesotho highlands" aria-label="The Lesotho highlands">
+                        <img src="images/pic1.jpg" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/pic2.jpg" data-alt="Poli-hali dam" data-caption="The Kingdom in the sky" aria-label="The Kingdom in the sky">
+                        <img src="images/pic2.jpg" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/pic3.jpg" data-alt="Different styles of Basotho blankets" data-caption="Basotho blankets" aria-label="Basotho blankets">
+                        <img src="images/pic3.jpg" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/bochaba.jpg" data-alt="Traditional Basotho item, bochaba" data-caption="Bochaba" aria-label="Bochaba">
+                        <img src="images/bochaba.jpg" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/bochaba2.jpg" data-alt="Another view of a Basotho traditional item, bochaba" data-caption="Bochaba, another view" aria-label="Bochaba, another view">
+                        <img src="images/bochaba2.jpg" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/gallery.webp" data-alt="Lesotho mountain scenery" data-caption="Mountain scenery" aria-label="Mountain scenery">
+                        <img src="images/gallery.webp" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/gallery2.webp" data-alt="Lesotho landscape" data-caption="Open grasslands" aria-label="Open grasslands">
+                        <img src="images/gallery2.webp" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/gallery3.webp" data-alt="Lesotho valley view" data-caption="Valley views" aria-label="Valley views">
+                        <img src="images/gallery3.webp" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/hiking1.webp" data-alt="Hiking in the Lesotho mountains" data-caption="Hiking trails" aria-label="Hiking trails">
+                        <img src="images/hiking1.webp" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/hiking2.webp" data-alt="Hikers on a mountain path in Lesotho" data-caption="On the path" aria-label="On the path">
+                        <img src="images/hiking2.webp" alt="">
+                    </button>
+                    <button type="button" class="thumb" data-full="images/hiking3.webp" data-alt="Hiking in Lesotho" data-caption="Summit views" aria-label="Summit views">
+                        <img src="images/hiking3.webp" alt="">
+                    </button>
+                </div>
+            </section>
 
-                <div class="col-12 col-md-6">
-                    <figure>
-                        <img src="images/pic3.jpg" alt="Different styles of Basotho blankets">
-                    <figcaption>Basotho blankets</figcaption>
-                    </figure>
-                </div>
-                    <div class="col-6 col-md-3">
-                        <figure>
-                            <img src="images/bochaba.jpg" alt="Traditional Basotho item,bochaba">
-                        </figure>
-                    </div>
-                <div class="col-6 col-md-3">
-                    <figure>
-                       <img src="images/bochaba2.jpg" alt="Another view of a Basotho traditional item, bochaba">
-                    </figure>
-                </div>
-            </div>
-        </section>
-    
-        <section>
-            <div class="container">
-                <div class="row">
-                    <div class="col-12 col-md-4">
-                        <img src="images/gallery2.webp">
-                </div>
-                <div class="col-12 col-md-4">
-                    <img src="images/gallery.webp">
-                </div>
-                <div class="col-12 col-md-4">
-                    <img src="images/gallery3.webp">
-                </div>
+            <section class="gallery-more">
+                <h2>More galleries</h2>
+                <a class="btn btn-outline-gold me-2" href="mountainbiking.html">Mountain Biking</a>
+                <a class="btn btn-outline-gold" href="ponytrek.html">Pony Treks</a>
+            </section>
 
-                </div>
-                
-                    
-            </div>
-
-        </section>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-4">
-                    <img src="images/hiking1.webp">
-                </div>
-                <div class="col-sm-4">
-                    <img src="images/hiking2.webp">
-                </div>
-                <div class="col-sm-4">
-                    <img src="images/hiking3.webp">
-                </div>
-            </div>
-        </div>
-        
-         <div class="container">
-
-            <ul class="gallery-links">
-                <li><a href="mountainbiking.html">Mountain Biking</a></li>
-                <li><a href="ponytrek.html">Pony Treks</a></li>
-            </ul>
-        </div>
-        <nav aria-label="Gallery pages" class="mb-4">
-            <ul class="pagination justify-content-center">
-                <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
-                <li class="page-item active" aria-current="page"><a class="page-link" href="gallery.html">1</a></li>
-                <li class="page-item"><a class="page-link" href="mountainbiking.html">2</a></li>
-                <li class="page-item"><a class="page-link" href="ponytrek.html">3</a></li>
-                <li class="page-item"><a class="page-link" href="mountainbiking.html">Next</a></li>
-            </ul>
-        </nav>
-    </main>
+            <nav aria-label="Gallery pages" class="my-4">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+                    <li class="page-item active" aria-current="page"><a class="page-link" href="gallery.html">1</a></li>
+                    <li class="page-item"><a class="page-link" href="mountainbiking.html">2</a></li>
+                    <li class="page-item"><a class="page-link" href="ponytrek.html">3</a></li>
+                    <li class="page-item"><a class="page-link" href="mountainbiking.html">Next</a></li>
+                </ul>
+            </nav>
+        </main>
     <div id="imgModal" class="img-modal">
   <span class="img-close" aria-label="Close">&times;</span>
   <img class="img-modal-content" id="modalImg" alt="">
